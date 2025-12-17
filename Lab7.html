@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Taiwan</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="stylelab7.css">
+</head>
+<body>
+
+<!-- Side Navigation -->
+<div class="side-nav">
+  <a href="#home">Home</a>
+  <a href="#slideshow">Places</a>
+  <a href="#profile">About</a>
+  <a href="#progress">Progress</a>
+  <a href="#faq">FAQ</a>
+</div>
+
+<!-- Hero Section -->
+<div id="home" class="image-container">
+  <img src="taiwan1.jpeg" alt="Taiwan Night City">
+
+  <div class="overlay-text">
+    <h1>Discover Taiwan</h1>
+    <p>Explore the City That Never Sleeps</p>
+  </div>
+
+  <div class="form-container">
+    <h2>Traveler Login</h2>
+    <form>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
+
+<!-- Slideshow -->
+<div id="slideshow" class="slideshow-container">
+  <div class="slide">
+    <img src="taipei2.jpeg" alt="Taipei">
+  </div>
+  <div class="slide">
+    <img src="jiufei2.jpg" alt="Jiufen">
+  </div>
+  <div class="slide">
+    <img src="taroko.jpg" alt="Taroko">
+  </div>
+</div>
+
+<!-- Profile -->
+<div id="profile" class="profile-card">
+
+  <img src="teha.jpg" class="profile-image" alt="Blogger">
+
+  <h3 class="profile-name">Taiwan Travel Blogger</h3>
+  <p class="profile-title">Exploring Cities, Culture & Night Life</p>
+
+  <p class="profile-desc">
+    I share travel experiences, city guides, and hidden gems across Taiwan,
+    focusing on night cities and modern culture.
+  </p>
+
+  <div class="profile-socials">
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+    <a href="#"><i class="fab fa-facebook"></i></a>
+  </div>
+
+</div>
+
+<!-- Progress -->
+<div id="progress" class="container">
+  <h3>Travel Blog Progress</h3>
+  <div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+  <button id="increase-progress">Increase Progress</button>
+</div>
+
+<!-- FAQ -->
+<div id="faq" class="container">
+  <h3>FAQ</h3>
+  <button class="collapsible">Taiwan Travel Information</button>
+  <div class="content-box">
+    <p>Taiwan is famous for its culture, food and night markets.</p>
+  </div>
+</div>
+
+<script src="slideshowlab7.js"></script>
+<script src="progress-barlab7.js"></script>
+<script src="collapsiblelab7.js"></script>
+
+</body>
+</html>
